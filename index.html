@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Horgászat Története</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      font-family: Arial, Helvetica, sans-serif;
+      background: #eef6fb;
+      color:#1b1b1b;
+      line-height:1.7;
+    }
+
+    header{
+      height:100vh;
+      background:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop');
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      color:white;
+      padding:20px;
+    }
+
+    header h1{
+      font-size:4rem;
+      margin-bottom:20px;
+    }
+
+    header p{
+      font-size:1.3rem;
+      max-width:800px;
+      margin:auto;
+    }
+
+    nav{
+      background:#0b3d5c;
+      padding:15px;
+      position:sticky;
+      top:0;
+      z-index:1000;
+      text-align:center;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin:0 15px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#7fd4ff;
+    }
+
+    section{
+      max-width:1100px;
+      margin:auto;
+      padding:80px 20px;
+    }
+
+    h2{
+      color:#0b3d5c;
+      margin-bottom:25px;
+      font-size:2.2rem;
+      border-left:6px solid #2196f3;
+      padding-left:15px;
+    }
+
+    .card{
+      background:white;
+      padding:30px;
+      border-radius:15px;
+      margin-bottom:30px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.08);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+    }
+
+    .timeline{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+      margin-top:40px;
+    }
+
+    .timeline-item{
+      background:#ffffff;
+      border-radius:15px;
+      padding:25px;
+      box-shadow:0 4px 12px rgba(0,0,0,0.08);
+      border-top:5px solid #2196f3;
+    }
+
+    .timeline-item h3{
+      margin-bottom:15px;
+      color:#0b3d5c;
+    }
+
+    .future{
+      background:linear-gradient(135deg,#0b3d5c,#2196f3);
+      color:white;
+      border-radius:20px;
+      padding:50px;
+      margin-top:40px;
+    }
+
+    .future h2{
+      color:white;
+      border-left:6px solid white;
+    }
+
+    footer{
+      background:#062235;
+      color:white;
+      text-align:center;
+      padding:30px;
+      margin-top:50px;
+    }
+
+    .hero-box{
+      background:rgba(255,255,255,0.08);
+      padding:40px;
+      border-radius:20px;
+      backdrop-filter:blur(5px);
+    }
+
+    @media(max-width:768px){
+      header h1{
+        font-size:2.5rem;
+      }
+
+      header p{
+        font-size:1rem;
+      }
+
+      nav a{
+        display:inline-block;
+        margin:8px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="hero-box">
+      <h1>A Horgászat Története</h1>
+      <p>
+        Fedezd fel a horgászat múltját, fejlődését és jövőjét.
+        Az ősi túlélési módszertől a modern sporthorgászatig.
+      </p>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#mult">Múlt</a>
+    <a href="#fejlodes">Fejlődés</a>
+    <a href="#jovo">Jövő</a>
+  </nav>
+
+  <section id="mult">
+    <h2>A Horgászat Múltja</h2>
+
+    <div class="card">
+      <p>
+        A horgászat több ezer éves múltra tekint vissza. Az őskori emberek
+        kezdetben egyszerű lándzsákkal és kézzel próbálták kifogni a halakat.
+        Később megjelentek az első csontból és fából készült horgok,
+        valamint a növényi rostokból készített hálók.
+      </p>
+    </div>
+
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <h3>Őskor</h3>
+        <p>
+          A halászat és horgászat fontos túlélési módszer volt.
+          Az emberek folyók és tavak közelében telepedtek le.
+        </p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>Ókor</h3>
+        <p>
+          Az egyiptomiak és rómaiak már fejlett horgásztechnikákat használtak,
+          csónakokkal és hálókkal dolgoztak.
+        </p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>Középkor</h3>
+        <p>
+          A horgászat Európában egyre népszerűbb lett,
+          különösen a nemesi udvarokban.
+        </p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>1800-as évek</h3>
+        <p>
+          Megjelentek a modern horgászbotok, orsók és mesterséges csalik.
+          A sporthorgászat fejlődésnek indult.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="fejlodes">
+    <h2>A Modern Horgászat</h2>
+
+    <div class="card">
+      <p>
+        Napjainkban a horgászat világszerte az egyik legnépszerűbb hobbi.
+        A modern technológia jelentősen megváltoztatta a módszereket:
+        radarok, halradarok, GPS rendszerek és speciális felszerelések
+        segítik a horgászokat.
+      </p>
+    </div>
+
+    <div class="card">
+      <p>
+        A sporthorgászat mellett egyre fontosabbá válik a természetvédelem.
+        Sok országban elterjedt a „fogd meg és engedd vissza” szemlélet,
+        amely segít megőrizni a halállományt a jövő generációi számára.
+      </p>
+    </div>
+  </section>
+
+  <section id="jovo">
+    <div class="future">
+      <h2>A Horgászat Jövője</h2>
+
+      <p>
+        A jövő horgászata várhatóan még inkább technológia-központú lesz.
+        Az intelligens eszközök, mesterséges intelligencia és környezetbarát
+        felszerelések új korszakot nyithatnak.
+      </p>
+
+      <br>
+
+      <p>
+        A fenntartható horgászat kiemelt szerepet kap majd,
+        hiszen a tavak és folyók védelme kulcsfontosságú a természet számára.
+      </p>
+
+      <br>
+
+      <p>
+        Elképzelhető, hogy a jövőben drónok, automatikus csónakok
+        és fejlett víz alatti kamerák segítik a horgászokat,
+        miközben a virtuális közösségek és online versenyek is tovább fejlődnek.
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <p>
+      © 2026 A Horgászat Története | Készítve GitHub Pages használatra
+    </p>
+  </footer>
+
+</body>
+</html>
