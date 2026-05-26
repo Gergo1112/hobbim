@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motorozás</title>
+
+  <style>
+    body{
+      margin:0;
+      font-family: Arial, sans-serif;
+      background:#111;
+      color:white;
+    }
+
+    header{
+      background:linear-gradient(to right,#000,#333);
+      text-align:center;
+      padding:40px;
+    }
+
+    header h1{
+      font-size:50px;
+      color:orange;
+    }
+
+    nav{
+      background:#222;
+      padding:15px;
+      text-align:center;
+    }
+
+    nav a{
+      color:white;
+      margin:15px;
+      text-decoration:none;
+      font-weight:bold;
+    }
+
+    nav a:hover{
+      color:orange;
+    }
+
+    .hero{
+      text-align:center;
+      margin-top:20px;
+    }
+
+    .hero img{
+      width:80%;
+      max-width:800px;
+      border-radius:15px;
+      box-shadow:0 0 20px orange;
+    }
+
+    .content{
+      padding:40px;
+      max-width:900px;
+      margin:auto;
+    }
+
+    .box{
+      background:#1e1e1e;
+      padding:25px;
+      margin-bottom:20px;
+      border-radius:12px;
+    }
+
+    footer{
+      background:black;
+      text-align:center;
+      padding:20px;
+      color:gray;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>🏍️ Motorozás</h1>
+  <p>Az én kedvenc hobbim</p>
+</header>
+
+<nav>
+  <a href="#">Főoldal</a>
+  <a href="#">Motorok</a>
+  <a href="#">Kalandok</a>
+</nav>
+
+<section class="hero">
+  <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?q=80&w=1200&auto=format&fit=crop" alt="Motor">
+</section>
+
+<section class="content">
+
+  <div class="box">
+    <h2>Miért szeretem a motorozást?</h2>
+    <p>
+      A motorozás szabadságot ad és adrenalint.
+      Szeretek hosszú utakat bejárni és új helyeket felfedezni.
+    </p>
+  </div>
+
+  <div class="box">
+    <h2>Kedvenc motorok</h2>
+    <ul>
+      <li>Yamaha R1</li>
+      <li>Kawasaki Ninja</li>
+      <li>Honda CBR</li>
+      <li>Ducati Panigale</li>
+    </ul>
+  </div>
+
+</section>
+
+<footer>
+  <p>© 2026 Motoros Weboldal</p>
+</footer>
+
+</body>
+</html>
